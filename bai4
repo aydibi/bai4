@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Chương trình đào tạo Web</title>
+</head>
+
+<body style="background-image:url('https://cdn.pixabay.com/photo/2015/04/19/08/32/flower-729510_1280.jpg'); background-size:cover; background-repeat:no-repeat;">
+
+<h3>
+    <a href="#">1. Kỹ thuật viên tin học</a><br>
+    <a href="ChuongTrinhDTWeb.html">2. Chuyên ngành Website</a>
+</h3>
+
+<h2 style="color:red;">Kỹ thuật viên tin học</h2>
+
+<a href="HocPhan1.html">Học phần I</a><br>
+<a href="HocPhan2.html">Học phần II</a><br>
+<a href="HocPhan3.html">Học phần III</a><br><br>
+
+<ol type="I">
+    <li>Tin học cơ bản
+        <ol>
+            <li>Tổng quan cấu trúc máy tính</li>
+            <li>Hệ điều hành Windows & Internet</li>
+        </ol>
+    </li>
+
+    <li>Tin học văn phòng
+        <ol>
+            <li>Microsoft Word</li>
+            <li>Microsoft Excel</li>
+        </ol>
+    </li>
+
+    <li>Tin học quản lý
+        <ol>
+            <li>Microsoft Access</li>
+            <li>Microsoft PowerPoint</li>
+        </ol>
+    </li>
+</ol>
+
+<p align="right"><a href="#">Đầu trang</a></p>
+
+</body>
+</html>
